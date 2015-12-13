@@ -15,3 +15,7 @@ Modules(All will be optional):
  
    * Leadership qualities
    * Sports.
+2. Capabilities
+   * Will be linked with google maps and show the address with coordinates etc.
+   * Display a page showing heat map of all the calls and pings originating.
+   * On zomming in you can get the exact location and address.
